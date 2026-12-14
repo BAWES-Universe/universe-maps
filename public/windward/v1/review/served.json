@@ -1,0 +1,143 @@
+{
+  "base": "https://bawes-universe.github.io/universe-maps/",
+  "commit": "d0e1ea30688cada5caf829b68c0d69cb1fcd2234",
+  "runtimeSHA256": [
+    {
+      "path": "windward/v1/deck-1.png",
+      "status": "200",
+      "cors": "*",
+      "mime": "image/png",
+      "bytes": 1436628,
+      "hash": "dd7809000c1e249d6a7bfca72d57ca783d7a5f2cf6626f39f73224dc2750a1dc",
+      "ok": true
+    },
+    {
+      "path": "windward/v1/deck-2.png",
+      "status": "200",
+      "cors": "*",
+      "mime": "image/png",
+      "bytes": 1458181,
+      "hash": "6efcf5f1bad674b94f26861c37d615285a39014d1b01e8109805d494b5ddd416",
+      "ok": true
+    },
+    {
+      "path": "windward/v1/deck-3.png",
+      "status": "200",
+      "cors": "*",
+      "mime": "image/png",
+      "bytes": 1625784,
+      "hash": "e52276c812142373c6605c057ddaa8d904ccc7c573feb1ab4376de9e3daa413f",
+      "ok": true
+    },
+    {
+      "path": "windward/v1/deck-4.png",
+      "status": "200",
+      "cors": "*",
+      "mime": "image/png",
+      "bytes": 1589068,
+      "hash": "b8fd98087d2b5c1193c3d2d2ea862db3ca7fb5eb7dd3700f9e28dfe092c3c92b",
+      "ok": true
+    },
+    {
+      "path": "windward/v1/deck-5.png",
+      "status": "200",
+      "cors": "*",
+      "mime": "image/png",
+      "bytes": 1470905,
+      "hash": "18a6ec2d6d6ff7233f0f4819b25699b8bd7007b0f2de57c3280208dd3a2266ed",
+      "ok": true
+    },
+    {
+      "path": "windward/v1/deck-6.png",
+      "status": "200",
+      "cors": "*",
+      "mime": "image/png",
+      "bytes": 1349090,
+      "hash": "33691e970c6610f7e73e8b7775b83cb235da44c89fc0f0d00778942eabcf37d9",
+      "ok": true
+    },
+    {
+      "path": "windward/v1/deck-7.png",
+      "status": "200",
+      "cors": "*",
+      "mime": "image/png",
+      "bytes": 138040,
+      "hash": "7242f80449ad237b8c43806b673e26cf381e4c4bcf8939fc1d28e400baf82655",
+      "ok": true
+    },
+    {
+      "path": "windward/v1/windward.js",
+      "status": "200",
+      "cors": "*",
+      "mime": "application/javascript; charset=utf-8",
+      "bytes": 4209,
+      "hash": "236f40c5088d4f6771594d73663f1e02131dfe729ed4180b10f4e3ef3a67521d",
+      "ok": true
+    },
+    {
+      "path": "windward/v1/windward.tmj",
+      "status": "200",
+      "cors": "*",
+      "mime": "application/octet-stream",
+      "bytes": 324069,
+      "hash": "1c068c9693f117858d85cc9ca2d300614dd49bb75fe2ea08519b068ee43c0f26",
+      "ok": true
+    },
+    {
+      "path": "windward/v1/windward.wam",
+      "status": "200",
+      "cors": "*",
+      "mime": "application/octet-stream",
+      "bytes": 7405,
+      "hash": "9a1272cc8d8091e6664de84cfd4b1c368aa9113368c8014c886cff91909cfa51",
+      "ok": true
+    }
+  ],
+  "preservedSampleGitBlobs": [
+    {
+      "path": "manta-bell/v1/bell.tmj",
+      "status": "200",
+      "cors": "*",
+      "mime": "application/octet-stream",
+      "bytes": 54863,
+      "hash": "b6f138f73d56f989476e0de64080a5c1a3db647a",
+      "ok": true
+    },
+    {
+      "path": "templates/2026-10-11-path-repairs/souk-floor-r8b/map32/lantern-souk-bazaar-r5.tmj",
+      "status": "200",
+      "cors": "*",
+      "mime": "application/octet-stream",
+      "bytes": 168814,
+      "hash": "989846f2f4eaa7c312fd1f77399de95773735e28",
+      "ok": true
+    },
+    {
+      "path": "butterfly-town/v11/map32/magical-campus.tmj",
+      "status": "200",
+      "cors": "*",
+      "mime": "application/octet-stream",
+      "bytes": 189430,
+      "hash": "15f2e8457134cfe4f711a0395a262a5f861fea32",
+      "ok": true
+    },
+    {
+      "path": "templates/2026-10-11-r1/PUBLICATION.md",
+      "status": "200",
+      "cors": "*",
+      "mime": "text/markdown; charset=utf-8",
+      "bytes": 618,
+      "hash": "7812504a1e68f112f1346dd8ecbfee18b94cb755",
+      "ok": true
+    },
+    {
+      "path": "previews/bawes-sky-campus-review-2026-10-22/campus.tmj",
+      "status": "200",
+      "cors": "*",
+      "mime": "application/octet-stream",
+      "bytes": 13281179,
+      "hash": "6a23976cb8a05a1191f6a77d7739a4461c514a81",
+      "ok": true
+    }
+  ]
+}

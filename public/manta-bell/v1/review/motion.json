@@ -1,0 +1,33 @@
+{
+  "animation": {
+    "tile": [
+      20,
+      8
+    ],
+    "pngHashes": [
+      "56cc07fec06b60d9056366623b2e558e8dbe8afb86f9e4672e78d09c83938842",
+      "792a5b0d36214262740431559224c71825e54e35dcd452fea27fecd1963cee92",
+      "118f0e519ad351617d0287229bef79263a9f93dc8b247f9a8a39aa9f1bff100d",
+      "7c544455d35a728dd0adaa0a0af92fc5b06fe595b95e1824c96451af412d7cea",
+      "792a5b0d36214262740431559224c71825e54e35dcd452fea27fecd1963cee92",
+      "56cc07fec06b60d9056366623b2e558e8dbe8afb86f9e4672e78d09c83938842"
+    ],
+    "unique": 4
+  },
+  "prefersReducedOnLoad": {
+    "hidden": true,
+    "layers": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "bell-door",
+      "trim",
+      "descent"
+    ]
+  },
+  "runtimeToggle": {
+    "hidden": false,
+    "note": "Separate mid-session emulation changed matchMedia in the script frame. The layer was still visible after 1300 ms."
+  }
+}

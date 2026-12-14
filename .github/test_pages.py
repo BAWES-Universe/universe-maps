@@ -7,6 +7,8 @@ from pathlib import Path
 import subprocess
 import tempfile
 
+from unittest import TestCase
+
 from pages import entries, git, plan
 
 
@@ -70,14 +72,29 @@ def test():
     assert entries(combined)[Path("a/map.tmj")] == entries(b)[Path("a/map.tmj")]
     assert git("show", combined + ":b/art.png") == "new"
 
+    checks = TestCase()
+    # Keep a published overlay even when a new revision tries to replace it.
+    overlay = Path("public/room.wam")
+    overlay.write_text("original")
+    revision = save()
+    site = release(winner, plan(winner), revision)
+    overlay.write_text("replacement")
+    save()
+    with checks.assertRaisesRegex(ValueError, "published WAM"):
+        plan(site)
+    overlay.unlink()
+    save()
+    assert plan(site) == git("rev-parse", site + "^{tree}")
+
     Path("public/b/art.png").write_bytes(b"wrong")
     save()
-    try:
-        plan(winner)
-    except ValueError as ex:
-        assert "Invalid release entry" in str(ex)
-    else:
-        raise AssertionError("accepted mismatched asset")
+    with checks.assertRaisesRegex(ValueError, "Invalid release entry"):
+        plan(site)
+    manifest = Path("public/b/runtime.sha256")
+    manifest.write_text(manifest.read_text().splitlines()[0] + "\n")
+    save()
+    with checks.assertRaisesRegex(ValueError, "Missing runtime file"):
+        plan(site)
 
 
 if __name__ == "__main__":

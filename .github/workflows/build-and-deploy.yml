@@ -1,35 +1,54 @@
 name: Build and deploy
 
 on:
+  pull_request:
+    branches: [master]
   push:
-    branches:
-      - master
-  workflow_dispatch: # allow manual execution
+    branches: [master]
+    paths-ignore: ['.github/**', 'README.md']
+  workflow_dispatch:
 
 permissions:
-  contents: write
-  pages: write
-  actions: write
+  contents: read
 
 jobs:
-  build-and-deploy:
+  preview:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v3
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v3
+      - uses: actions/checkout@v6
         with:
-          node-version: "18.x"
-          registry-url: "https://registry.npmjs.org"
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+      - run: python3 -B .github/test_pages.py
+      - name: Rehearse against live tree and link to the PR revision
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+        run: python3 .github/pages.py
 
-      - name: Install Dependencies
-        run: npm install
-
-      - name: Build project
-        run: npm run build
+  build-and-deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    concurrency:
+      group: publish-maps
+      cancel-in-progress: false
+    steps:
+      # Read the latest master inside the lock. A newer queued run can
+      # supersede a waiting one, so never publish just the triggering diff.
+      - uses: actions/checkout@v6
+        with:
+          ref: master
+          fetch-depth: 0
+          filter: blob:none
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22.x"
 
       - name: Extract UPLOAD_MODE from .env
         run: |
@@ -79,15 +98,37 @@ jobs:
           fi
 
       - name: Deploy using WA Map Storage
-        if: ${{ env.UPLOAD_MODE == 'MAP_STORAGE' }}
-        run: npm run upload-only
+        if: env.UPLOAD_MODE == 'MAP_STORAGE'
+        run: npm install && npm run build && npm run upload-only
 
-      - name: Deploy using Github Pages
-        if: ${{ env.UPLOAD_MODE == 'GH_PAGES' }}
-        uses: JamesIves/github-pages-deploy-action@releases/v3
-        with:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BRANCH: gh-pages
-          FOLDER: dist/
-          BASE_BRANCH: master
+      - name: Stage changed runtime files over the current Pages tree
+        if: env.UPLOAD_MODE == 'GH_PAGES'
+        id: plan
+        run: python3 .github/pages.py
 
+      - name: Publish one fast-forward commit
+        if: steps.plan.outputs.changed == '1'
+        env:
+          TREE: ${{ steps.plan.outputs.tree }}
+          PARENT: ${{ steps.plan.outputs.parent }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          source_sha=$(git rev-parse HEAD)
+          test "$source_sha" = "$(git ls-remote origin refs/heads/master | cut -f1)"
+          commit=$(git commit-tree "$TREE" -p "$PARENT" -m "Deploying to gh-pages from master @ $source_sha")
+          git push origin "$commit:refs/heads/gh-pages"
+
+      # GITHUB_TOKEN pushes alone do not guarantee a Pages build.
+      - name: Request Pages refresh
+        if: steps.plan.outputs.changed == '1' || (github.event_name == 'workflow_dispatch' && steps.plan.outputs.changed == '0')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          api="repos/$GITHUB_REPOSITORY/pages/builds"
+          if [ "${{ steps.plan.outputs.changed }}" = 0 ]; then
+            # Recover a failed refresh after the branch push, without an empty commit.
+            latest=$(gh api "$api/latest" --jq '.commit + ":" + .status')
+            [[ "$latest" == "${{ steps.plan.outputs.parent }}:built" ]] && exit 0
+          fi
+          gh api --method POST "$api"

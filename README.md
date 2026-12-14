@@ -12,6 +12,16 @@
 
 👨🏻‍🔧 If you have any questions, feel free to ask in the [WorkAdventure office](https://play.staging.workadventu.re/@/tcm/workadventure/wa-village).
 
+## Publishing BAWES maps
+
+1. Open a PR to `master`. Put a ready-to-play map and its files under `public/<map>/<version>/`. For updates, keep the same path. Use new filenames for changed assets when old clients might have a cached TMJ.
+2. In the **Build and deploy** run summary, open the Play link for the PR revision. This uses WorkAdventure and jsDelivr for public static packages. Check the planned writes in the preview job. For the original root maps use the local Vite preview below.
+3. Merge after review. Actions publishes changed files to the same URLs and requests a Pages refresh. Never push previews directly to `gh-pages`. To retry, run **Build and deploy** on current `master`. Never rerun an older workflow with full-site cleanup.
+
+A package containing editable sources or evidence can list just its runtime files in `runtime.sha256` using `sha256sum` from that directory. Include every required file and update hashes in the same PR. Without a manifest, files under `public/` are public. Check release size before adding large assets. Existing paths survive source removals and renames. Existing WAM replacements are blocked. A new companion WAM does not change a room's editor state.
+
+Run `python3 -B .github/test_pages.py` for the offline regression test. With complete history and an up-to-date `origin/gh-pages`, run `python3 .github/pages.py` from a clean checkout of the candidate commit for a dry run. The planner reads the last master SHA from Pages commit history and includes any pending changes. It never pushes. Keep the Pages branch history intact.
+
 ## 🚀 Upload your map
 
 In the `.env` file, you can set your upload strategy to `GH_PAGES` (default) or `MAP_STORAGE`. Simply comment out the option you don't want to use.
@@ -22,9 +32,9 @@ Uploading a map using the [WA map storage](https://docs.workadventu.re/map-build
 
 ## 🗂️ Structure
 
-We recommend following this file structure:
+For the original Vite starter maps, use this file structure:
 
-- *`public/`*: Static files like PDFs or audio files
+- *`public/`*: Static map packages, PDFs and audio
 - *`src/`*: Script files or design source files
 - *`tilesets/`*: All PNG tilesets
 

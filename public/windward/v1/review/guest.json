@@ -1,0 +1,72 @@
+{
+  "url": "https://play.workadventu.re/_/windward-v1/bawes-universe.github.io/universe-maps/windward/v1/windward.tmj",
+  "connected": true,
+  "ws": [
+    {
+      "url": "wss://pusher.workadventu.re/ws/room",
+      "received": 7,
+      "sent": 66,
+      "errors": []
+    }
+  ],
+  "resources": [
+    [
+      200,
+      "https://pusher.workadventu.re/map"
+    ],
+    [
+      200,
+      "https://pusher.workadventu.re/anonymLogin"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/windward/v1/windward.tmj"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/windward/v1/deck-3.png"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/windward/v1/deck-4.png"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/windward/v1/deck-7.png"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/windward/v1/deck-5.png"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/windward/v1/deck-6.png"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/windward/v1/deck-2.png"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/windward/v1/deck-1.png"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/windward/v1/windward.js"
+    ]
+  ],
+  "positions": [
+    {
+      "x": 1648,
+      "y": 2096
+    },
+    {
+      "x": 1648,
+      "y": 1739
+    },
+    {
+      "x": 1648,
+      "y": 1344
+    }
+  ]
+}

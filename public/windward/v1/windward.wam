@@ -1,0 +1,283 @@
+{
+  "version": "2.0.0",
+  "mapUrl": "./windward.tmj",
+  "entities": {},
+  "areas": [
+    {
+      "id": "ce425fcb-abeb-55dc-bc2e-35389fabe551",
+      "name": "Focus library",
+      "x": 640,
+      "y": 640,
+      "width": 480,
+      "height": 192,
+      "visible": true,
+      "properties": [
+        {
+          "id": "8c4514a8-ddb9-5ae0-836f-6c2b03c91ff0",
+          "type": "areaDescriptionProperties",
+          "searchable": true,
+          "description": "Focus library"
+        }
+      ]
+    },
+    {
+      "id": "3c9211af-0636-5b80-bbce-d907ebd29ca5",
+      "name": "Studio and pair desks",
+      "x": 512,
+      "y": 960,
+      "width": 672,
+      "height": 544,
+      "visible": true,
+      "properties": [
+        {
+          "id": "a02da84a-d26b-58c8-bea2-2cd36142b80d",
+          "type": "areaDescriptionProperties",
+          "searchable": true,
+          "description": "Studio and pair desks"
+        }
+      ]
+    },
+    {
+      "id": "391f6602-1ade-51ad-8310-bf7663c51f08",
+      "name": "SUN meeting room",
+      "x": 2176,
+      "y": 800,
+      "width": 288,
+      "height": 320,
+      "visible": true,
+      "properties": [
+        {
+          "id": "89151caf-57e9-574b-ba30-d6c5bf8b707f",
+          "type": "livekitRoomProperty",
+          "roomName": "windward-391f6602-1ade-51ad-8310-bf7663c51f08",
+          "livekitRoomConfig": {
+            "startWithAudioMuted": true,
+            "startWithVideoMuted": true,
+            "disableChat": false,
+            "raiseHandEnabled": true
+          }
+        },
+        {
+          "id": "13e993c2-2ec8-5775-9455-ca548f0d586a",
+          "type": "lockableAreaPropertyData",
+          "allowedTags": []
+        },
+        {
+          "id": "9763b2a6-48df-58d4-9223-62ee7f2abb38",
+          "type": "areaDescriptionProperties",
+          "searchable": true,
+          "description": "SUN meeting room"
+        }
+      ]
+    },
+    {
+      "id": "26a300f0-e3bc-592c-b928-30d75de94bd1",
+      "name": "MOON meeting room",
+      "x": 2560,
+      "y": 800,
+      "width": 288,
+      "height": 320,
+      "visible": true,
+      "properties": [
+        {
+          "id": "c7b428a0-c376-5996-b871-691ca7e1f760",
+          "type": "livekitRoomProperty",
+          "roomName": "windward-26a300f0-e3bc-592c-b928-30d75de94bd1",
+          "livekitRoomConfig": {
+            "startWithAudioMuted": true,
+            "startWithVideoMuted": true,
+            "disableChat": false,
+            "raiseHandEnabled": true
+          }
+        },
+        {
+          "id": "730275d7-db26-586e-be11-8a22d25de683",
+          "type": "lockableAreaPropertyData",
+          "allowedTags": []
+        },
+        {
+          "id": "09565e54-6287-50be-8426-54c3c336a000",
+          "type": "areaDescriptionProperties",
+          "searchable": true,
+          "description": "MOON meeting room"
+        }
+      ]
+    },
+    {
+      "id": "a287945c-cb17-5c44-a92a-23e69b5974dc",
+      "name": "DAWN meeting room",
+      "x": 2496,
+      "y": 1344,
+      "width": 288,
+      "height": 288,
+      "visible": true,
+      "properties": [
+        {
+          "id": "1d68f56d-3e0e-581a-9e27-fbb4229b03dd",
+          "type": "livekitRoomProperty",
+          "roomName": "windward-a287945c-cb17-5c44-a92a-23e69b5974dc",
+          "livekitRoomConfig": {
+            "startWithAudioMuted": true,
+            "startWithVideoMuted": true,
+            "disableChat": false,
+            "raiseHandEnabled": true
+          }
+        },
+        {
+          "id": "3478df43-f6c7-5461-b9f9-5e467adc1028",
+          "type": "lockableAreaPropertyData",
+          "allowedTags": []
+        },
+        {
+          "id": "0897d805-5117-54db-a55c-cb7aeaee4e69",
+          "type": "areaDescriptionProperties",
+          "searchable": true,
+          "description": "DAWN meeting room"
+        }
+      ]
+    },
+    {
+      "id": "87fd2407-7264-5428-b687-bc82abf76b81",
+      "name": "Host stage",
+      "x": 1504,
+      "y": 320,
+      "width": 320,
+      "height": 128,
+      "visible": true,
+      "properties": [
+        {
+          "id": "e3612989-ec2f-58e9-b773-f641a2266a90",
+          "type": "speakerMegaphone",
+          "name": "Windward Stage",
+          "chatEnabled": true,
+          "seeAttendees": false
+        },
+        {
+          "id": "9a77203f-8081-594f-bf65-2fc7120b99f8",
+          "type": "restrictedRightsPropertyData",
+          "readTags": [],
+          "writeTags": [
+            "admin",
+            "editor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9bb0f4af-acff-5433-ba47-ea5b490a2743",
+      "name": "Event seating",
+      "x": 1344,
+      "y": 480,
+      "width": 640,
+      "height": 288,
+      "visible": true,
+      "properties": [
+        {
+          "id": "36328d63-d4ad-5d20-b3e8-42950da2d443",
+          "type": "listenerMegaphone",
+          "speakerZoneName": "87fd2407-7264-5428-b687-bc82abf76b81",
+          "chatEnabled": true,
+          "allowTalking": false,
+          "raiseHandEnabled": true
+        },
+        {
+          "id": "d27a21e1-4876-57c6-b3e8-cfaa7f778417",
+          "type": "areaDescriptionProperties",
+          "searchable": true,
+          "description": "Event seating"
+        }
+      ]
+    },
+    {
+      "id": "168bdcfb-1a00-51a3-a3b3-bcb6bdc3cb35",
+      "name": "Cloud café",
+      "x": 2048,
+      "y": 1376,
+      "width": 352,
+      "height": 320,
+      "visible": true,
+      "properties": [
+        {
+          "id": "bd718ee1-a552-5d57-a25b-f86aadb68afd",
+          "type": "areaDescriptionProperties",
+          "searchable": true,
+          "description": "Cloud café"
+        }
+      ]
+    },
+    {
+      "id": "ca9049e1-f479-5abf-802b-748c3c4d6523",
+      "name": "Palm reading terrace",
+      "x": 992,
+      "y": 1632,
+      "width": 288,
+      "height": 192,
+      "visible": true,
+      "properties": [
+        {
+          "id": "558275e2-b872-5a1b-87b2-7fa44740e04a",
+          "type": "areaDescriptionProperties",
+          "searchable": true,
+          "description": "Palm reading terrace"
+        }
+      ]
+    },
+    {
+      "id": "8916bf65-0b33-567a-9f32-9e0b342b9e2b",
+      "name": "Compass court",
+      "x": 1344,
+      "y": 928,
+      "width": 640,
+      "height": 576,
+      "visible": true,
+      "properties": [
+        {
+          "id": "0bc33e8a-a72b-57c6-a3eb-c3e772cfb7f3",
+          "type": "areaDescriptionProperties",
+          "searchable": true,
+          "description": "Compass court"
+        }
+      ]
+    },
+    {
+      "id": "5842b69d-5ad8-5c4e-a016-16b0994142b7",
+      "name": "Arrivals",
+      "x": 1568,
+      "y": 2048,
+      "width": 192,
+      "height": 128,
+      "visible": true,
+      "properties": [
+        {
+          "id": "f9d352e6-9ce4-5f95-b3e8-61a66c845664",
+          "type": "areaDescriptionProperties",
+          "searchable": true,
+          "description": "Arrivals"
+        }
+      ]
+    },
+    {
+      "id": "ce6e16ad-c4c3-5503-892d-ed75275d22c8",
+      "name": "Welcome desk",
+      "x": 1504,
+      "y": 1568,
+      "width": 320,
+      "height": 192,
+      "visible": true,
+      "properties": [
+        {
+          "id": "5f35b650-0b55-5052-a48e-1a2cc461e1b6",
+          "type": "areaDescriptionProperties",
+          "searchable": true,
+          "description": "Welcome desk"
+        }
+      ]
+    }
+  ],
+  "entityCollections": [],
+  "metadata": {
+    "name": "Windward",
+    "areasSearchable": 11,
+    "entitiesSearchable": 0
+  }
+}

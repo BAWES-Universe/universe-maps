@@ -1,0 +1,2093 @@
+[
+  {
+    "tag": "desktop-idle",
+    "passed": true,
+    "availability": 2,
+    "x": 1680,
+    "y": 2096,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1253,
+      1829,
+      854,
+      534
+    ],
+    "remote": [],
+    "samples": 120,
+    "medianFPS": 56.934757232666016,
+    "minFPS": 55.91300964355469,
+    "maxFPS": 57.70106792449951,
+    "jsHeapBytes": 177000000
+  },
+  {
+    "tag": "01-lift",
+    "passed": true,
+    "availability": 2,
+    "x": 1680,
+    "y": 2096,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1253,
+      1829,
+      854,
+      534
+    ],
+    "remote": []
+  },
+  {
+    "tag": "02-opening",
+    "passed": true,
+    "availability": 2,
+    "x": 1647.6666666666665,
+    "y": 1952,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1220,
+      1685,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      1648,
+      1968
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "Arrival gate"
+    ]
+  },
+  {
+    "tag": "lobby",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 1856,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      1589,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      1648,
+      1872
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "03-welcome",
+    "passed": true,
+    "availability": 1,
+    "x": 1647.6666666666665,
+    "y": 1760,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1220,
+      1493,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      1648,
+      1776
+    ],
+    "expectedFacing": null,
+    "require": [
+      "Arrival gate"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "04-guide",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 1632,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      1365,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      1648,
+      1648
+    ],
+    "expectedFacing": "down",
+    "require": [
+      "Front edges"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "05-counter",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 1648,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      1381,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "ArrowDown against reception"
+  },
+  {
+    "tag": "06-reveal",
+    "passed": true,
+    "availability": 1,
+    "x": 1520,
+    "y": 1472,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1093,
+      1205,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      1520,
+      1488
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "07-water",
+    "passed": true,
+    "availability": 1,
+    "x": 1647.6666666666665,
+    "y": 1344,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1220,
+      1077,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      1648,
+      1360
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "native-water",
+    "passed": true,
+    "availability": 1,
+    "x": 1647.6666666666665,
+    "y": 1344,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1220,
+      1077,
+      854,
+      534
+    ],
+    "remote": [],
+    "sampledGidsPerTile": [
+      1,
+      1,
+      12,
+      12,
+      1,
+      1,
+      1,
+      12,
+      12,
+      12,
+      12,
+      1,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      1,
+      12,
+      12,
+      12,
+      12,
+      1,
+      1,
+      1,
+      12,
+      12,
+      1,
+      1
+    ],
+    "uniqueFrames": 12
+  },
+  {
+    "tag": "08-tea",
+    "passed": true,
+    "availability": 1,
+    "x": 1296,
+    "y": 1216,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      869,
+      949,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      1296,
+      1232
+    ],
+    "expectedFacing": "right",
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "09-studio",
+    "passed": true,
+    "availability": 1,
+    "x": 816,
+    "y": 1024,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      389,
+      757,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      816,
+      1040
+    ],
+    "expectedFacing": "up",
+    "require": [],
+    "exclude": [
+      "Linked"
+    ]
+  },
+  {
+    "tag": "10-desk",
+    "passed": true,
+    "availability": 1,
+    "x": 816,
+    "y": 1024,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      389,
+      757,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "ArrowUp against laptop"
+  },
+  {
+    "tag": "11-focus-door",
+    "passed": true,
+    "availability": 1,
+    "x": 879.6666666666666,
+    "y": 864,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      452,
+      597,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      880,
+      880
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "FOCUS doors"
+    ]
+  },
+  {
+    "tag": "12-focus",
+    "passed": true,
+    "availability": 2,
+    "x": 944,
+    "y": 704,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      517,
+      437,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      944,
+      720
+    ],
+    "expectedFacing": "up",
+    "require": [
+      "FOCUS doors"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "13-audience",
+    "passed": true,
+    "availability": 1,
+    "x": 1456,
+    "y": 704,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1029,
+      437,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      1456,
+      720
+    ],
+    "expectedFacing": "up",
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "14-demo",
+    "passed": true,
+    "availability": 1,
+    "x": 1552,
+    "y": 384,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Demo",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1125,
+      117,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      1552,
+      400
+    ],
+    "expectedFacing": null,
+    "require": [
+      "Demo"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "15-questions",
+    "passed": true,
+    "availability": 1,
+    "x": 1647.6666666666665,
+    "y": 384,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Questions",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1220,
+      117,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      1648,
+      400
+    ],
+    "expectedFacing": null,
+    "require": [
+      "Questions"
+    ],
+    "exclude": [
+      "Demo"
+    ]
+  },
+  {
+    "tag": "16-break",
+    "passed": true,
+    "availability": 1,
+    "x": 1776,
+    "y": 384,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Break",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1349,
+      117,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      1776,
+      400
+    ],
+    "expectedFacing": null,
+    "require": [
+      "Break"
+    ],
+    "exclude": [
+      "Questions"
+    ]
+  },
+  {
+    "tag": "17-sun",
+    "passed": true,
+    "availability": 1,
+    "x": 2320,
+    "y": 1152,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1893,
+      885,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      2320,
+      1168
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "SUN doors",
+      "Break"
+    ]
+  },
+  {
+    "tag": "18-meet",
+    "passed": true,
+    "availability": 1,
+    "x": 2288,
+    "y": 928,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1861,
+      661,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      2288,
+      944
+    ],
+    "expectedFacing": "down",
+    "require": [
+      "SUN doors"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "19-coffee",
+    "passed": true,
+    "availability": 1,
+    "x": 2256,
+    "y": 1472,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1829,
+      1205,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      2256,
+      1488
+    ],
+    "expectedFacing": "up",
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "20-secret",
+    "passed": true,
+    "availability": 1,
+    "x": 2128,
+    "y": 1792,
+    "heading": "left",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1701,
+      1525,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      2128,
+      1808
+    ],
+    "expectedFacing": null,
+    "require": [
+      "Skywatch"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "21-return",
+    "passed": true,
+    "availability": 2,
+    "x": 1648,
+    "y": 2080,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      1813,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      1648,
+      2096
+    ],
+    "expectedFacing": null,
+    "require": [
+      "Skywatch",
+      "Arrival gate"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "south-edge",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 2272,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      2005,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      1648,
+      2288
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "22-rail",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 2320,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      2053,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "ArrowDown into sky"
+  },
+  {
+    "tag": "blocked-counter",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 2320,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      2053,
+      854,
+      534
+    ],
+    "remote": [],
+    "blockedTile": [
+      50,
+      52
+    ]
+  },
+  {
+    "tag": "blocked-laptop",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 2320,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      2053,
+      854,
+      534
+    ],
+    "remote": [],
+    "blockedTile": [
+      25,
+      31
+    ]
+  },
+  {
+    "tag": "blocked-glass",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 2320,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      2053,
+      854,
+      534
+    ],
+    "remote": [],
+    "blockedTile": [
+      80,
+      35
+    ]
+  },
+  {
+    "tag": "blocked-pool",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 2320,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      2053,
+      854,
+      534
+    ],
+    "remote": [],
+    "blockedTile": [
+      51,
+      37
+    ]
+  },
+  {
+    "tag": "blocked-sky",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 2320,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      2053,
+      854,
+      534
+    ],
+    "remote": [],
+    "blockedTile": [
+      3,
+      3
+    ]
+  },
+  {
+    "tag": "single",
+    "passed": true,
+    "availability": 1,
+    "x": 816,
+    "y": 1024,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      389,
+      757,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      816,
+      1040
+    ],
+    "expectedFacing": "up",
+    "require": [],
+    "exclude": [
+      "Linked"
+    ]
+  },
+  {
+    "tag": "portrait-idle",
+    "passed": true,
+    "availability": 2,
+    "x": 1616,
+    "y": 2096,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      1421,
+      1674,
+      390,
+      844
+    ],
+    "remote": [],
+    "samples": 120,
+    "medianFPS": 46.0072021484375,
+    "minFPS": 43.67626953125,
+    "maxFPS": 48.755401611328125,
+    "jsHeapBytes": 188000000
+  },
+  {
+    "tag": "23-portrait",
+    "passed": true,
+    "availability": 2,
+    "x": 1616,
+    "y": 2096,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      1421,
+      1674,
+      390,
+      844
+    ],
+    "remote": []
+  },
+  {
+    "tag": "24-tap",
+    "passed": true,
+    "availability": 2,
+    "x": 1648,
+    "y": 1952,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      1453,
+      1530,
+      390,
+      844
+    ],
+    "remote": [],
+    "via": "tap",
+    "targetFeet": [
+      1648,
+      1968
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "Arrival gate"
+    ]
+  },
+  {
+    "tag": "25-welcome",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 1760,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      1453,
+      1338,
+      390,
+      844
+    ],
+    "remote": [],
+    "via": "tap",
+    "targetFeet": [
+      1648,
+      1776
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "26-around",
+    "passed": true,
+    "availability": 1,
+    "x": 1552,
+    "y": 1600,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      1357,
+      1178,
+      390,
+      844
+    ],
+    "remote": [],
+    "via": "tap",
+    "targetFeet": [
+      1552,
+      1616
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "27-fountain",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 1376,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      1453,
+      954,
+      390,
+      844
+    ],
+    "remote": [],
+    "via": "tap",
+    "targetFeet": [
+      1648,
+      1392
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "28-near-studio",
+    "passed": true,
+    "availability": 1,
+    "x": 848,
+    "y": 1120,
+    "heading": "left",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      653,
+      698,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        816,
+        1024
+      ]
+    ],
+    "via": "path",
+    "targetFeet": [
+      848,
+      1136
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "29-pair",
+    "passed": true,
+    "availability": 1,
+    "x": 848,
+    "y": 1024,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "Linked",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      653,
+      588,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        816,
+        1024
+      ]
+    ],
+    "via": "tap",
+    "targetFeet": [
+      848,
+      1040
+    ],
+    "expectedFacing": "up",
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "30-paired",
+    "passed": true,
+    "availability": 1,
+    "x": 816,
+    "y": 1024,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "Linked",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      272,
+      678,
+      854,
+      534
+    ],
+    "remote": [
+      [
+        848,
+        1024
+      ]
+    ]
+  },
+  {
+    "tag": "31-portrait-pair",
+    "passed": true,
+    "availability": 1,
+    "x": 848,
+    "y": 1024,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "Linked",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      653,
+      579,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        816,
+        1024
+      ]
+    ]
+  },
+  {
+    "tag": "32-leave",
+    "passed": true,
+    "availability": 1,
+    "x": 912,
+    "y": 1088,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      717,
+      698,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        816,
+        1024
+      ]
+    ],
+    "via": "tap",
+    "targetFeet": [
+      912,
+      1104
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "Linked"
+    ]
+  },
+  {
+    "tag": "pair-reset",
+    "passed": true,
+    "availability": 1,
+    "x": 816,
+    "y": 1024,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      389,
+      725,
+      854,
+      534
+    ],
+    "remote": [
+      [
+        912,
+        1088
+      ]
+    ]
+  },
+  {
+    "tag": "33-show",
+    "passed": true,
+    "availability": 1,
+    "x": 1584,
+    "y": 512,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      1389,
+      126,
+      390,
+      844
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      1584,
+      528
+    ],
+    "expectedFacing": "up",
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "34-host",
+    "passed": true,
+    "availability": 1,
+    "x": 1648,
+    "y": 384,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Questions",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      85,
+      854,
+      534
+    ],
+    "remote": [
+      [
+        1584,
+        512
+      ]
+    ],
+    "via": "path",
+    "targetFeet": [
+      1648,
+      400
+    ],
+    "expectedFacing": null,
+    "require": [
+      "Questions"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "35-shared-cue",
+    "passed": true,
+    "availability": 1,
+    "x": 1584,
+    "y": 512,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Questions",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      1389,
+      126,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        1648,
+        384
+      ]
+    ]
+  },
+  {
+    "tag": "36-regatta",
+    "passed": true,
+    "availability": 1,
+    "x": 2128,
+    "y": 1792,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      1933,
+      1406,
+      390,
+      844
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      2128,
+      1808
+    ],
+    "expectedFacing": null,
+    "require": [
+      "Skywatch"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "37-portrait-return",
+    "passed": true,
+    "availability": 2,
+    "x": 1648,
+    "y": 2080,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      1453,
+      1694,
+      390,
+      844
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      1648,
+      2096
+    ],
+    "expectedFacing": null,
+    "require": [
+      "Arrival gate"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "final-return",
+    "passed": true,
+    "availability": 2,
+    "x": 1648,
+    "y": 2080,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "Windward",
+      "Hull",
+      "start",
+      "Water and flight",
+      "FOCUS doors",
+      "SUN doors",
+      "MOON doors",
+      "DAWN doors",
+      "Skywatch",
+      "Arrival gate",
+      "Front edges"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      1221,
+      1781,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      1648,
+      2096
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "Questions"
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "url": "https://play.workadventu.re/_/manta-bell-v1/bawes-universe.github.io/universe-maps/manta-bell/v1/bell.tmj",
+  "connected": true,
+  "ws": [
+    {
+      "url": "wss://pusher.workadventu.re/ws/room",
+      "received": 6,
+      "sent": 41,
+      "errors": []
+    }
+  ],
+  "resources": [
+    [
+      200,
+      "https://pusher.workadventu.re/map"
+    ],
+    [
+      200,
+      "https://pusher.workadventu.re/anonymLogin"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/manta-bell/v1/bell.tmj"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/manta-bell/v1/light.png"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/manta-bell/v1/west.png"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/manta-bell/v1/east.png"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/manta-bell/v1/bell.js"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/manta-bell/v1/pearl.wav"
+    ],
+    [
+      200,
+      "https://bawes-universe.github.io/universe-maps/manta-bell/v1/duet.wav"
+    ]
+  ],
+  "positions": [
+    {
+      "x": 752,
+      "y": 880
+    },
+    {
+      "x": 752,
+      "y": 493
+    },
+    {
+      "x": 720,
+      "y": 288
+    }
+  ]
+}

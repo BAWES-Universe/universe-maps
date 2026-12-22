@@ -65,7 +65,7 @@ const nativeNearbyAudio = installNativeAudio();
         if (disposed || token !== sequence) return;
         const current = await WA.player.getPosition();
         if (!inside(current, threshold)) {
-          transitioning = false; show('gate-threshold-charge', false); nativeNearbyAudio.cancelGate(token); reconcile(current, false); return;
+          transitioning = false; show('gate-threshold-charge', false); nativeNearbyAudio.cancelGate(token); releaseCamera(1); reconcile(current, false); return;
         }
         for (let level = 1; level <= 4 && !media.matches; level++) {
           if (disposed || token !== sequence) return;
@@ -76,7 +76,7 @@ const nativeNearbyAudio = installNativeAudio();
       const atHandoff = await WA.player.getPosition();
       if (disposed || token !== sequence) return;
       if (!inside(atHandoff, threshold)) {
-        transitioning = false; curtain(0); show('gate-threshold-charge', false); nativeNearbyAudio.cancelGate(token); reconcile(atHandoff, false); return;
+        transitioning = false; curtain(0); show('gate-threshold-charge', false); nativeNearbyAudio.cancelGate(token); releaseCamera(1); reconcile(atHandoff, false); return;
       }
       releaseCamera(1);
       // The fork resolves this against the PLAY URL. Supply a verified room URL, not a sibling asset path.

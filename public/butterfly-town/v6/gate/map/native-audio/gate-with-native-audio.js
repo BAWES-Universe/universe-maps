@@ -72,6 +72,12 @@ const nativeNearbyAudio = installNativeAudio();
           curtain(level); await sleep(55);
         }
       }
+      // The veil takes time to close. Never move someone who has stepped away meanwhile.
+      const atHandoff = await WA.player.getPosition();
+      if (disposed || token !== sequence) return;
+      if (!inside(atHandoff, threshold)) {
+        transitioning = false; curtain(0); show('gate-threshold-charge', false); nativeNearbyAudio.cancelGate(token); reconcile(atHandoff, false); return;
+      }
       releaseCamera(1);
       // The fork resolves this against the PLAY URL. Supply a verified room URL, not a sibling asset path.
       nativeNearbyAudio.pauseForTransition();

@@ -1,0 +1,121 @@
+{
+  "scope": "Offline hull, tile centers, NESW paths, trim alpha only",
+  "runtimeFiles": 7,
+  "runtimeBytes": 4611023,
+  "images": 3,
+  "rgbaBytes": 7733248,
+  "maxEdge": 1024,
+  "gids": 1888,
+  "animations": 6,
+  "frames": 52,
+  "tileLayers": 12,
+  "spawn": [
+    23,
+    27
+  ],
+  "reachable": 337,
+  "blocked": 1199,
+  "seats": 6,
+  "clearHeadPixels": 4032,
+  "routes": [
+    {
+      "name": "deck-nw",
+      "type": "seat",
+      "tile": [
+        22,
+        12
+      ],
+      "sides": "NESW",
+      "out": 16,
+      "back": 16
+    },
+    {
+      "name": "deck-ne",
+      "type": "seat",
+      "tile": [
+        25,
+        12
+      ],
+      "sides": "NESW",
+      "out": 17,
+      "back": 17
+    },
+    {
+      "name": "deck-sw",
+      "type": "seat",
+      "tile": [
+        22,
+        14
+      ],
+      "sides": "NESW",
+      "out": 14,
+      "back": 14
+    },
+    {
+      "name": "deck-se",
+      "type": "seat",
+      "tile": [
+        25,
+        14
+      ],
+      "sides": "NESW",
+      "out": 15,
+      "back": 15
+    },
+    {
+      "name": "salon-west",
+      "type": "seat",
+      "tile": [
+        5,
+        9
+      ],
+      "sides": "NSW",
+      "out": 36,
+      "back": 36
+    },
+    {
+      "name": "salon-east",
+      "type": "seat",
+      "tile": [
+        7,
+        9
+      ],
+      "sides": "NES",
+      "out": 34,
+      "back": 34
+    },
+    {
+      "name": "port",
+      "type": "pad",
+      "tile": [
+        22,
+        9
+      ],
+      "sides": "NESW",
+      "out": 19,
+      "back": 19
+    },
+    {
+      "name": "starboard",
+      "type": "pad",
+      "tile": [
+        25,
+        9
+      ],
+      "sides": "NESW",
+      "out": 20,
+      "back": 20
+    },
+    {
+      "name": "nursery",
+      "type": "discovery",
+      "tile": [
+        43,
+        10
+      ],
+      "sides": "NESW",
+      "out": 37,
+      "back": 37
+    }
+  ]
+}

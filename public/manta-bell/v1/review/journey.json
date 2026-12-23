@@ -1,0 +1,1465 @@
+[
+  {
+    "tag": "desktop-idle",
+    "passed": true,
+    "x": 752,
+    "y": 880,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim",
+      "descent"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      325,
+      490,
+      854,
+      534
+    ],
+    "remote": [],
+    "samples": 120,
+    "medianFPS": 58.755859375,
+    "minFPS": 58.0078125,
+    "maxFPS": 59.06689453125,
+    "jsHeapBytes": 139000000
+  },
+  {
+    "tag": "01-bell",
+    "passed": true,
+    "x": 752,
+    "y": 880,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim",
+      "descent"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      325,
+      490,
+      854,
+      534
+    ],
+    "remote": []
+  },
+  {
+    "tag": "02-airlock",
+    "passed": true,
+    "x": 751.6666666666666,
+    "y": 704,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "plankton",
+      "trim",
+      "descent"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      324,
+      437,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      752,
+      720
+    ],
+    "expectedFacing": null,
+    "require": [
+      "descent"
+    ],
+    "exclude": [
+      "bell-door"
+    ]
+  },
+  {
+    "tag": "03-light",
+    "passed": true,
+    "x": 752,
+    "y": 512,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      325,
+      245,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      752,
+      528
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "descent"
+    ]
+  },
+  {
+    "tag": "04-deck",
+    "passed": true,
+    "x": 720,
+    "y": 384,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      293,
+      117,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      720,
+      400
+    ],
+    "expectedFacing": "down",
+    "require": [
+      "bell-door",
+      "trim"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "05-pearl",
+    "passed": true,
+    "x": 719.6666666666666,
+    "y": 288,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "port",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      292,
+      21,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "click",
+    "targetFeet": [
+      720,
+      304
+    ],
+    "expectedFacing": null,
+    "require": [
+      "port"
+    ],
+    "exclude": [
+      "golden-tide"
+    ]
+  },
+  {
+    "tag": "06-nursery",
+    "passed": true,
+    "x": 1392,
+    "y": 320,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      682,
+      53,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      1392,
+      336
+    ],
+    "expectedFacing": null,
+    "require": [
+      "nursery"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "07-keepsake",
+    "passed": true,
+    "x": 784,
+    "y": 384,
+    "heading": "left",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      357,
+      117,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      784,
+      400
+    ],
+    "expectedFacing": null,
+    "require": [
+      "nursery"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "08-table",
+    "passed": true,
+    "x": 784,
+    "y": 400,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      357,
+      133,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "ArrowDown 440 ms"
+  },
+  {
+    "tag": "09-return",
+    "passed": true,
+    "x": 752,
+    "y": 864,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      325,
+      490,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      752,
+      880
+    ],
+    "expectedFacing": null,
+    "require": [
+      "bell-door"
+    ],
+    "exclude": [
+      "descent"
+    ]
+  },
+  {
+    "tag": "10-column",
+    "passed": true,
+    "x": 752,
+    "y": 736,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      325,
+      469,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      752,
+      752
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "bell-door"
+    ]
+  },
+  {
+    "tag": "11-rail",
+    "passed": true,
+    "x": 744,
+    "y": 736,
+    "heading": "left",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      317,
+      469,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "ArrowLeft 600 ms"
+  },
+  {
+    "tag": "seat-nw",
+    "passed": true,
+    "x": 720,
+    "y": 384,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      293,
+      117,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      720,
+      400
+    ],
+    "expectedFacing": "down",
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "seat-ne",
+    "passed": true,
+    "x": 816,
+    "y": 384,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      389,
+      117,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      816,
+      400
+    ],
+    "expectedFacing": "down",
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "seat-sw",
+    "passed": true,
+    "x": 720,
+    "y": 448,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      293,
+      181,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      720,
+      464
+    ],
+    "expectedFacing": "up",
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "seat-se",
+    "passed": true,
+    "x": 816,
+    "y": 448,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      389,
+      181,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      816,
+      464
+    ],
+    "expectedFacing": "up",
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "12-salon-door",
+    "passed": true,
+    "x": 432,
+    "y": 320,
+    "heading": "left",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      5,
+      53,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      432,
+      336
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "salon-door"
+    ]
+  },
+  {
+    "tag": "13-tea",
+    "passed": true,
+    "x": 176,
+    "y": 288,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      0,
+      21,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      176,
+      304
+    ],
+    "expectedFacing": "right",
+    "require": [
+      "salon-door"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "14-east-seat",
+    "passed": true,
+    "x": 240,
+    "y": 288,
+    "heading": "left",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      0,
+      21,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      240,
+      304
+    ],
+    "expectedFacing": "left",
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "15-single",
+    "passed": true,
+    "x": 720,
+    "y": 288,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "port",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      293,
+      21,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      720,
+      304
+    ],
+    "expectedFacing": null,
+    "require": [
+      "port"
+    ],
+    "exclude": [
+      "golden-tide"
+    ]
+  },
+  {
+    "tag": "blocked-tea",
+    "passed": true,
+    "x": 720,
+    "y": 288,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "port",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      293,
+      21,
+      854,
+      534
+    ],
+    "remote": [],
+    "target": [
+      208,
+      304
+    ]
+  },
+  {
+    "tag": "blocked-tray",
+    "passed": true,
+    "x": 720,
+    "y": 288,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "port",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      293,
+      21,
+      854,
+      534
+    ],
+    "remote": [],
+    "target": [
+      752,
+      432
+    ]
+  },
+  {
+    "tag": "blocked-shell",
+    "passed": true,
+    "x": 720,
+    "y": 288,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "port",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      293,
+      21,
+      854,
+      534
+    ],
+    "remote": [],
+    "target": [
+      1392,
+      272
+    ]
+  },
+  {
+    "tag": "blocked-ocean",
+    "passed": true,
+    "x": 720,
+    "y": 288,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "port",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      293,
+      21,
+      854,
+      534
+    ],
+    "remote": [],
+    "target": [
+      16,
+      16
+    ]
+  },
+  {
+    "tag": "phone-idle",
+    "passed": true,
+    "x": 752,
+    "y": 880,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim",
+      "descent"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      557,
+      180,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        720,
+        288
+      ]
+    ],
+    "samples": 120,
+    "medianFPS": 52.58331298828125,
+    "minFPS": 50.111083984375,
+    "maxFPS": 53.93748474121094,
+    "jsHeapBytes": 157000000
+  },
+  {
+    "tag": "16-phone",
+    "passed": true,
+    "x": 752,
+    "y": 880,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim",
+      "descent"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      557,
+      180,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        720,
+        288
+      ]
+    ]
+  },
+  {
+    "tag": "17-tap",
+    "passed": true,
+    "x": 752,
+    "y": 704,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "plankton",
+      "trim",
+      "descent"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      557,
+      180,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        720,
+        288
+      ]
+    ],
+    "via": "tap",
+    "targetFeet": [
+      752,
+      720
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "bell-door"
+    ]
+  },
+  {
+    "tag": "18-reveal",
+    "passed": true,
+    "x": 752,
+    "y": 512,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      557,
+      90,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        720,
+        288
+      ]
+    ],
+    "via": "tap",
+    "targetFeet": [
+      752,
+      528
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "descent"
+    ]
+  },
+  {
+    "tag": "19-chair",
+    "passed": true,
+    "x": 816,
+    "y": 448,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      621,
+      26,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        720,
+        288
+      ]
+    ],
+    "via": "tap",
+    "targetFeet": [
+      816,
+      464
+    ],
+    "expectedFacing": "up",
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "20-east-pearl",
+    "passed": true,
+    "x": 816,
+    "y": 288,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "port",
+      "starboard",
+      "golden-tide",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      621,
+      0,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        720,
+        288
+      ]
+    ],
+    "via": "tap",
+    "targetFeet": [
+      816,
+      304
+    ],
+    "expectedFacing": null,
+    "require": [
+      "starboard"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "21-phone-duet",
+    "passed": true,
+    "x": 816,
+    "y": 288,
+    "heading": "up",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "port",
+      "starboard",
+      "golden-tide",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      621,
+      0,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        720,
+        288
+      ]
+    ]
+  },
+  {
+    "tag": "22-duet",
+    "passed": true,
+    "x": 720,
+    "y": 288,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "port",
+      "starboard",
+      "golden-tide",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      293,
+      21,
+      854,
+      534
+    ],
+    "remote": [
+      [
+        816,
+        288
+      ]
+    ]
+  },
+  {
+    "tag": "23-off",
+    "passed": true,
+    "x": 944,
+    "y": 320,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      749,
+      0,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        720,
+        288
+      ]
+    ],
+    "via": "tap",
+    "targetFeet": [
+      944,
+      336
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": [
+      "golden-tide"
+    ]
+  },
+  {
+    "tag": "24-reset",
+    "passed": true,
+    "x": 720,
+    "y": 288,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "port",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      293,
+      21,
+      854,
+      534
+    ],
+    "remote": [
+      [
+        944,
+        320
+      ]
+    ]
+  },
+  {
+    "tag": "25-reef",
+    "passed": true,
+    "x": 1392,
+    "y": 320,
+    "heading": "right",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      1146,
+      0,
+      390,
+      844
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      1392,
+      336
+    ],
+    "expectedFacing": null,
+    "require": [
+      "nursery"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "26-return",
+    "passed": true,
+    "x": 752,
+    "y": 864,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "camera": [
+      557,
+      180,
+      390,
+      844
+    ],
+    "remote": [
+      [
+        720,
+        288
+      ]
+    ],
+    "via": "path",
+    "targetFeet": [
+      752,
+      880
+    ],
+    "expectedFacing": null,
+    "require": [
+      "bell-door",
+      "nursery"
+    ],
+    "exclude": []
+  },
+  {
+    "tag": "north-approach",
+    "passed": true,
+    "x": 720,
+    "y": 352,
+    "heading": "down",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      293,
+      85,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "path",
+    "targetFeet": [
+      720,
+      368
+    ],
+    "expectedFacing": null,
+    "require": [],
+    "exclude": []
+  },
+  {
+    "tag": "cancel-seat",
+    "passed": true,
+    "x": 630,
+    "y": 451,
+    "heading": "left",
+    "scale": 1,
+    "walking": false,
+    "visible": [
+      "station",
+      "hull",
+      "start",
+      "nursery",
+      "salon-door",
+      "bell-door",
+      "plankton",
+      "trim"
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "camera": [
+      203,
+      184,
+      854,
+      534
+    ],
+    "remote": [],
+    "via": "ArrowLeft during chair alignment"
+  }
+]

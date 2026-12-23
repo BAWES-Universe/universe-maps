@@ -1,0 +1,98 @@
+{
+  "base": "https://bawes-universe.github.io/universe-maps/",
+  "commit": "0590e45f3a4a8a0141fa703bdd9abfbe55e3f975",
+  "runtimeSHA256": [
+    {
+      "path": "manta-bell/v1/bell.js",
+      "status": "200",
+      "cors": "*",
+      "mime": "application/javascript; charset=utf-8",
+      "bytes": 4838,
+      "hash": "73d2ca449d8011c4bc318c2ba785aba52cb83db92240b642b32fcdc551947782",
+      "ok": true
+    },
+    {
+      "path": "manta-bell/v1/bell.tmj",
+      "status": "200",
+      "cors": "*",
+      "mime": "application/octet-stream",
+      "bytes": 54863,
+      "hash": "03052bedec85a452e00f46207d5e4c4b8a5424463df1a71d45634f3a21c9458d",
+      "ok": true
+    },
+    {
+      "path": "manta-bell/v1/duet.wav",
+      "status": "200",
+      "cors": "*",
+      "mime": "audio/wav",
+      "bytes": 118232,
+      "hash": "c54e02ccda6cb8c95bd8e87f4cffd5089febeb48798ecd50dcf84ba9f0c2ec64",
+      "ok": true
+    },
+    {
+      "path": "manta-bell/v1/east.png",
+      "status": "200",
+      "cors": "*",
+      "mime": "image/png",
+      "bytes": 2032985,
+      "hash": "72fcf25da8b9739a00651df36d1e952c08d260d3a536a0e60be203f7e2750a8f",
+      "ok": true
+    },
+    {
+      "path": "manta-bell/v1/light.png",
+      "status": "200",
+      "cors": "*",
+      "mime": "image/png",
+      "bytes": 281756,
+      "hash": "afbf8240c587740ba930fa53b60814fd368d3612fb40be8d1407c4f1de5d124b",
+      "ok": true
+    },
+    {
+      "path": "manta-bell/v1/pearl.wav",
+      "status": "200",
+      "cors": "*",
+      "mime": "audio/wav",
+      "bytes": 82070,
+      "hash": "743f1eaad66f76be095c79ee71a107a5dfb8644e03505e809d83942fb420b8e3",
+      "ok": true
+    },
+    {
+      "path": "manta-bell/v1/west.png",
+      "status": "200",
+      "cors": "*",
+      "mime": "image/png",
+      "bytes": 2036032,
+      "hash": "720ed200e946a3e2172550347760ee476e650d943048a41e9c0f13eeb128b67e",
+      "ok": true
+    }
+  ],
+  "preservedSampleGitBlobs": [
+    {
+      "path": "butterfly-town/v11/map32/magical-campus.tmj",
+      "status": "200",
+      "cors": "*",
+      "mime": "application/octet-stream",
+      "bytes": 189430,
+      "hash": "15f2e8457134cfe4f711a0395a262a5f861fea32",
+      "ok": true
+    },
+    {
+      "path": "templates/2026-10-11-r1/PUBLICATION.md",
+      "status": "200",
+      "cors": "*",
+      "mime": "text/markdown; charset=utf-8",
+      "bytes": 618,
+      "hash": "7812504a1e68f112f1346dd8ecbfee18b94cb755",
+      "ok": true
+    },
+    {
+      "path": "previews/bawes-sky-campus-review-2026-10-22/campus.tmj",
+      "status": "200",
+      "cors": "*",
+      "mime": "application/octet-stream",
+      "bytes": 13281179,
+      "hash": "6a23976cb8a05a1191f6a77d7739a4461c514a81",
+      "ok": true
+    }
+  ]
+}

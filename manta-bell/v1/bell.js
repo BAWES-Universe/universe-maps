@@ -62,6 +62,8 @@
   }
   function update(p) {
     me = p;
+    // A hidden script frame may never get the change event, so check here too.
+    motion();
     const foot = p.y + 16;
     if (foot < 648) revealed = true;
     layer('descent', !revealed);
@@ -83,10 +85,12 @@
     if (p.moving) return;
     const seat = seats.find(o => distance(p, o) < 15);
     if (!seat || seat === lastSeat) return;
-    lastSeat = seat;
     const facing = seat.properties.find(o => o.name === 'facing').value;
     const [dx, dy] = {up:[0,1], down:[0,-1], left:[1,0], right:[-1,0]}[facing];
-    if (p.direction === facing && distance(p, seat) < 4) return;
+    if (p.direction === facing && distance(p, seat) < 4) {
+      lastSeat = seat;
+      return;
+    }
     pending = setTimeout(async () => {
       if (gone || distance(me, seat) >= 15 || me.moving) return;
       aligning = true;
@@ -95,7 +99,9 @@
           const step = await WA.player.moveTo(seat.x + dx*32, seat.y + dy*32);
           if (step.cancelled || gone) return;
         }
-        await WA.player.moveTo(seat.x, seat.y);
+        const sit = await WA.player.moveTo(seat.x, seat.y);
+        // An interrupted approach stays unset, so stopping here again retries.
+        if (!sit.cancelled) lastSeat = seat;
       } catch (error) {
         console.warn('Chair approach interrupted', error);
       } finally {

@@ -2,9 +2,10 @@
   "revision": "souk-floor-r8b",
   "supersedes": "souk-r7",
   "runtime_sha256": {
+    "lantern-souk-bazaar-r5-arrival.wam": "afaf5bc153935e4145d48d0b87c3bf0fce38dba6ed19bc28b964968a4ccc14c8",
     "lantern-souk-bazaar-r5.wam": "b846f9c7efc49266da1ab937291fa3a21e4d3f82dfa2f45ee0b669fff4063696",
     "ground-and-objects-2.png": "de102943cf1eb05f5eae806bf9a6b239e0fa0258356dcc41c35a8df57f621ca2",
-    "lantern-souk-bazaar-r5.tmj": "c4457603a936e39fdbb7b4419c7a9504f1777ee0690b7ffdd5c5143c654b53d5",
+    "lantern-souk-bazaar-r5.tmj": "e1dc4f9daa689e7803f87532856d4532ea95e487b5cd160065dfaed72ea5e8ff",
     "markers.png": "b0775cba09eadf2fde241b35daa28cdcd03af6d23e99e0decd32b42f13f6d220",
     "ground-and-objects-0.png": "993ead23ce6e83f3ae78f7903eb2e931855573598051f169fe8831809243405a",
     "ground-and-objects-1.png": "8ae7090f0205b1e5c5f95160edda471f1915906e5f9111a36ea01af90d508ca5",
@@ -14,7 +15,7 @@
     "souk-floor-r8b-source.zip": "5a050a1f24caf55d7724ca72aa4b86ad4cfdc608d201cce32c322a6bcbae01ee"
   },
   "review_scope": "Fresh visible-floor, depicted-path, body, head and scene audit; isolated source rebuild",
-  "tmj_sha256": "c4457603a936e39fdbb7b4419c7a9504f1777ee0690b7ffdd5c5143c654b53d5",
+  "tmj_sha256": "e1dc4f9daa689e7803f87532856d4532ea95e487b5cd160065dfaed72ea5e8ff",
   "limits": "Local source/native/static checks passed. Live browser, keyboard, devices and media not verified.",
   "private_source_rebuild": {
     "pass": true,

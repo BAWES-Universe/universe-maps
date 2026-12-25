@@ -162,7 +162,6 @@ def plan(pages):
             blob = git("hash-object", "-w", "--no-filters", "--", str(src))
             git("update-index", "--add", "--cacheinfo", "100644", blob, str(dest), env=env)
         tree = git("write-tree", "--missing-ok", env=env)
-    check_size(pages, inputs)
     new = entries(tree)
     if old.keys() - new.keys():
         raise ValueError("Pages deletion refused")
@@ -171,6 +170,10 @@ def plan(pages):
         raise ValueError("Refusing to overwrite a published WAM")
     if delta - inputs.keys():
         raise ValueError("Unexpected Pages changes")
+    # Only a publish that adds something is measured: asking again for the build of what is already on the branch
+    # must not depend on it.
+    if delta:
+        check_size(pages, inputs)
     for path in sorted(delta):
         print("update" if path in old else "add", path)
     print(f"{len(old) - len(delta & old.keys())} unchanged, {len(delta)} writes, 0 deletions")

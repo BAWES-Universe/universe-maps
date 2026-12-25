@@ -81,6 +81,12 @@ def test():
     with checks.assertRaisesRegex(ValueError, "over the Pages limit"):
         plan(winner)
     pages.LIMIT = limit
+
+    # Nothing new to publish: nothing is measured, so a retry of the Pages build never waits on it.
+    current = release(winner, plan(winner), third)
+    measure, pages.sizes = pages.sizes, lambda commit: checks.fail("measured although nothing changes")
+    assert plan(current) == combined
+    pages.sizes = measure
     # Keep a published overlay even when a new revision tries to replace it.
     overlay = Path("public/room.wam")
     overlay.write_text("original")

@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin"><title>Diwaniya TV · تلفزيون الديوانية</title><link rel="stylesheet" href="panel.css">
+<main class="card"><small lang="ar" dir="rtl">تلفزيون الديوانية</small><h1>Diwaniya TV</h1><p>Bring a public, embeddable YouTube stream or video everyone has permission to watch. Nothing plays until you choose.</p>
+<form id="watch"><label for="video">YouTube link</label><input id="video" type="url" placeholder="https://www.youtube.com/…" required><button>Load on my screen</button></form>
+<p id="status" role="status" style="margin-top:12px"></p><div id="screen"></div><small>This is a personal viewer, not synchronized playback. Share the same link with friends to watch the same live feed. If embedding is blocked, use the direct link.</small>
+</main><script>
+document.querySelector('form').onsubmit=e=>{e.preventDefault();const s=document.querySelector('#status'), box=document.querySelector('#screen');box.replaceChildren();try{
+const u=new URL(document.querySelector('#video').value);if(u.protocol!=='https:'||u.username||u.password||u.port)throw Error();
+let id;if(u.hostname==='youtu.be')id=u.pathname.split('/')[1];else if(['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname)){if(u.pathname==='/watch')id=u.searchParams.get('v');else id=u.pathname.match(/^\/(?:live|embed)\/([^/]+)\/?$/)?.[1];}
+if(!/^[a-zA-Z0-9_-]{11}$/.test(id||''))throw Error();
+const f=document.createElement('iframe');f.className='screen';f.title='YouTube viewer';f.referrerPolicy='strict-origin-when-cross-origin';f.src='https://www.youtube-nocookie.com/embed/'+id;f.allow='encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;box.append(f);
+const a=document.createElement('a');a.href='https://www.youtube.com/watch?v='+id;a.target='_blank';a.rel='noopener';a.textContent='Open directly on YouTube';s.replaceChildren(a);
+}catch{s.textContent='Use a public HTTPS YouTube video or live link.';}};
+</script></html>

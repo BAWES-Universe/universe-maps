@@ -6,6 +6,8 @@ A Kuwaiti diwaniya at blue hour. Walk in from the sikkah and through the open ga
 
 48 × 32 tiles at the standard 32 px tile size. The scene is at native scale, not enlarged 2×: Wokas are twice as large relative to the furniture as in the previous PR build. Doorways are visibly open and the seats do not block them. The detached entrance lamps are gone; the wall-mounted lights remain.
 
+The visible palm canopies and planters are solid. The three sofas' cushion surfaces are walkable from the front; their arms and backs are solid. This is collision geometry, not a sit action.
+
 Only the base art, collision and spawn ship. There are **no** gameplay scripts, prompts, URL actions, TV player, WAM, custom objects or areas. Add Kout, TV, chairs, and other interactions in a new room using Universe Map Editor. Do not replace a live room's map or overlay.
 
 ## Verify

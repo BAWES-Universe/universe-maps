@@ -22,6 +22,12 @@ def inside(p, rect):
 grid = [(x, y) for y in range(H) for x in range(W)]
 floor = {p for p in grid if any(inside(center(p), r) for r in layout["floor"])
          and not any(inside(center(p), r) for r in layout["obstacles"])}
+# The carpet and cushions can be stood on. Backs/arms remain outside the walk mask.
+# Palms have no separate foreground sprite in this baked art, so the visible foliage is solid.
+palm_cells = {p for p in grid if any(inside(center(p), r) for palm in layout["palms"] for r in palm["block"])}
+seats = {p for p in grid if any(inside(center(p), surface["walk"]) for surface in layout["seat_surfaces"])}
+assert not palm_cells & seats
+floor = (floor | seats) - palm_cells
 spawn = tile(layout["start"])
 assert spawn in floor
 connected = {spawn}
@@ -33,6 +39,16 @@ while queue:
             connected.add(step)
             queue.append(step)
 assert floor == connected, sorted(floor-connected)
+for palm in layout["palms"]:
+    cells = {p for p in grid if any(inside(center(p), r) for r in palm["block"])}
+    assert cells and not cells & floor, palm["name"]
+    print(f'{palm["name"]}: {len(cells)} solid cells, including canopy')
+for surface in layout["seat_surfaces"]:
+    cells = {p for p in grid if inside(center(p), surface["walk"])}
+    assert len(cells) >= 3 and cells <= connected, surface["name"]
+    assert all(tile(p) in connected for p in surface["approach"]), surface["name"]
+    assert all(tile(p) not in floor for p in surface["blocked"]), surface["name"]
+    print(f'{surface["name"]}: {len(cells)} reachable cushion tiles, solid backs and arms')
 properties = lambda **kw: [dict(name=k,type="bool" if type(v) is bool else "string",value=v) for k,v in kw.items()]
 def layer(i, name, data):
     return dict(id=i,name=name,type="tilelayer",width=W,height=H,opacity=1,visible=True,x=0,y=0,data=data)

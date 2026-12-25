@@ -27,6 +27,7 @@ jobs:
           PR_BASE: ${{ github.event.pull_request.base.sha }}
           PR_SHA: ${{ github.event.pull_request.head.sha }}
           PR_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          GH_TOKEN: ${{ github.token }}
         run: python3 .github/pages.py
 
   build-and-deploy:
@@ -104,6 +105,8 @@ jobs:
       - name: Stage changed runtime files over the current Pages tree
         if: env.UPLOAD_MODE == 'GH_PAGES'
         id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python3 .github/pages.py
 
       - name: Publish one fast-forward commit

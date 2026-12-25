@@ -21,6 +21,32 @@ def entries(tree):
     }
 
 
+# The push to gh-pages comes before Pages builds it, so a site that is too big to build would leave the branch
+# unable to publish anything. GitHub says "1 GB"; the site already publishes above 10**9 bytes.
+LIMIT = 1024**3
+
+
+def sizes(commit):
+    """Bytes of every published file. CI has none of the old blobs (blob:none), so there GitHub is asked."""
+    repo = os.getenv("GITHUB_REPOSITORY")
+    if repo:
+        listing = json.loads(subprocess.check_output(["gh", "api", f"repos/{repo}/git/trees/{commit}?recursive=1"]))
+        if listing.get("truncated"):
+            raise ValueError("Cannot measure the published site")
+        return {Path(i["path"]): i["size"] for i in listing["tree"] if i["type"] == "blob"}
+    rows = (row.split("\t", 1) for row in git("ls-tree", "-rzl", commit).split("\0") if row)
+    return {Path(path): int(meta.split()[3]) for meta, path in rows}
+
+
+def check_size(pages, inputs):
+    total = sizes(pages)
+    total.update((dest, src.stat().st_size) for dest, src in inputs.items())
+    size = sum(total.values())
+    if size > LIMIT:
+        raise ValueError(f"The site would be {size} bytes, over the Pages limit of {LIMIT}. Nothing was published.")
+    print(f"Site size {size} of {LIMIT} bytes")
+
+
 def runtime(public):
     """A package with runtime.sha256 ships only its verified release files."""
     files = set(public)
@@ -144,6 +170,10 @@ def plan(pages):
         raise ValueError("Refusing to overwrite a published WAM")
     if delta - inputs.keys():
         raise ValueError("Unexpected Pages changes")
+    # Only a publish that adds something is measured: asking again for the build of what is already on the branch
+    # must not depend on it.
+    if delta:
+        check_size(pages, inputs)
     for path in sorted(delta):
         print("update" if path in old else "add", path)
     print(f"{len(old) - len(delta & old.keys())} unchanged, {len(delta)} writes, 0 deletions")

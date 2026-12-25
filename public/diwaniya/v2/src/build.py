@@ -4,6 +4,8 @@ from pathlib import Path
 import hashlib
 import json
 
+from palm_tiles import palm_tiles
+
 root = Path(__file__).resolve().parents[1]
 layout = json.loads((root / "src/layout.json").read_text())
 W, H, S = 48, 32, 32
@@ -23,8 +25,8 @@ grid = [(x, y) for y in range(H) for x in range(W)]
 floor = {p for p in grid if any(inside(center(p), r) for r in layout["floor"])
          and not any(inside(center(p), r) for r in layout["obstacles"])}
 # The carpet and cushions can be stood on. Backs/arms remain outside the walk mask.
-# Palms have no separate foreground sprite in this baked art, so the visible foliage is solid.
-palm_cells = {p for p in grid if any(inside(center(p), r) for palm in layout["palms"] for r in palm["block"])}
+# The planters/trunk bases collide; the canopy is in the foreground layer, not the walk mask.
+palm_cells = {p for p in grid if any(inside(center(p), palm["base"]) for palm in layout["palms"])}
 seats = {p for p in grid if any(inside(center(p), surface["walk"]) for surface in layout["seat_surfaces"])}
 assert not palm_cells & seats
 floor = (floor | seats) - palm_cells
@@ -39,10 +41,6 @@ while queue:
             connected.add(step)
             queue.append(step)
 assert floor == connected, sorted(floor-connected)
-for palm in layout["palms"]:
-    cells = {p for p in grid if any(inside(center(p), r) for r in palm["block"])}
-    assert cells and not cells & floor, palm["name"]
-    print(f'{palm["name"]}: {len(cells)} solid cells, including canopy')
 for surface in layout["seat_surfaces"]:
     cells = {p for p in grid if inside(center(p), surface["walk"])}
     assert len(cells) >= 3 and cells <= connected, surface["name"]
@@ -75,15 +73,28 @@ layers=[layer(1,"Textured diwaniya",list(range(1,solid))),
 # No baked interactions: new rooms add them in the Universe Map Editor.
 layers.append(dict(id=4,name="floorLayer",type="objectgroup",draworder="topdown",x=0,y=0,
                    opacity=1,visible=True,objects=[]))
+# Universe and WorkAdventure draw tile layers after the floorLayer above players.
+foreground, (atlas_w,atlas_h), count = palm_tiles(root, layout, W,H,S,solid+2)
+layers.append(layer(5,"Palm fronds above Wokas",foreground))
+for palm in layout["palms"]:
+    a,b=map(tile,palm["crossing"])
+    assert a[1]==b[1]
+    crossing=[(x,a[1]) for x in range(a[0],b[0]+1)]
+    assert set(crossing)<=connected, (palm["name"], crossing)
+    assert not foreground[a[1]*W+a[0]] and not foreground[b[1]*W+b[0]], palm["name"]
+    assert sum(bool(foreground[y*W+x]) for x,y in crossing)>=3, palm["name"]
+    assert all(p not in floor for p in palm_cells)
+    print(f'{palm["name"]}: enters from clear paving, walks behind fronds, exits; base blocked')
 m=dict(type="map",width=W,height=H,tilewidth=S,tileheight=S,orientation="orthogonal",
        renderorder="right-down",version="1.10",tiledversion="1.11.2",infinite=False,
-       compressionlevel=-1,nextlayerid=5,nextobjectid=1,layers=layers,
+       compressionlevel=-1,nextlayerid=6,nextobjectid=1,layers=layers,
        properties=properties(mapName="Diwaniyat Al-Kout | ديوانية الكوت"),
        tilesets=[tileset(1,"Original Kuwait blue-hour diwaniya","diwaniya-woka-scale.jpg",W*S,H*S),
                  dict(tileset(solid,"Wall and furniture masks","collision.png",S,S),
                       tiles=[dict(id=0,properties=properties(collides=True))]),
-                 tileset(solid+1,"Spawn marker","collision.png",S,S)])
+                 tileset(solid+1,"Spawn marker","collision.png",S,S),
+                 dict(tileset(solid+2,"Palm canopy cutouts","diwaniya-palms-foreground.png",atlas_w,atlas_h),tilecount=count)])
 (root/"diwaniya.tmj").write_text(json.dumps(m,ensure_ascii=False,separators=(",",":"))+"\n")
-runtime=("diwaniya.tmj","diwaniya-woka-scale.jpg","collision.png")
+runtime=("diwaniya.tmj","diwaniya-woka-scale.jpg","collision.png","diwaniya-palms-foreground.png")
 (root/"runtime.sha256").write_text("".join(f"{hashlib.sha256((root/f).read_bytes()).hexdigest()}  {f}\n" for f in runtime))
 print(f"{len(floor)} connected walk tiles; both sides of each doorway reachable")

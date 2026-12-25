@@ -29,7 +29,13 @@ floor = {p for p in grid if any(inside(center(p), r) for r in layout["floor"])
 palm_cells = {p for p in grid if any(inside(center(p), palm["base"]) for palm in layout["palms"])}
 seats = {p for p in grid if any(inside(center(p), surface["walk"]) for surface in layout["seat_surfaces"])}
 assert not palm_cells & seats
-floor = (floor | seats) - palm_cells
+# A player's feet can reach each card-table chair. Only tabletops collide.
+kout_tops = {tuple(p) for table in layout["kout_tables"] for p in table["top"]}
+kout_places = {tuple(place["tile"]) for table in layout["kout_tables"] for place in table["places"]}
+assert len(kout_places) == sum(len(table["places"]) for table in layout["kout_tables"])
+assert kout_places <= floor, sorted(kout_places-floor)
+assert not kout_tops & (seats | kout_places | palm_cells)
+floor = (floor | seats) - palm_cells - kout_tops
 spawn = tile(layout["start"])
 assert spawn in floor
 connected = {spawn}
@@ -47,6 +53,25 @@ for surface in layout["seat_surfaces"]:
     assert all(tile(p) in connected for p in surface["approach"]), surface["name"]
     assert all(tile(p) not in floor for p in surface["blocked"]), surface["name"]
     print(f'{surface["name"]}: {len(cells)} reachable cushion tiles, solid backs and arms')
+# Even when every chair is occupied, the aisle to each place stays open.
+aisle_floor = floor - kout_places
+reachable_aisles = {spawn}
+q = deque([spawn])
+while q:
+    x, y = q.popleft()
+    for step in ((x-1,y),(x+1,y),(x,y-1),(x,y+1)):
+        if step in aisle_floor - reachable_aisles:
+            reachable_aisles.add(step)
+            q.append(step)
+for table, count in zip(layout["kout_tables"], (6, 4, 4), strict=True):
+    assert len(table["places"]) == count
+    for place in table["places"]:
+        spot, aisle = tuple(place["tile"]), tuple(place["aisle"])
+        assert spot in connected and aisle in reachable_aisles, (table["name"], place)
+        assert sum(abs(a-b) for a,b in zip(spot, aisle)) == 1
+    assert all(tuple(p) not in floor for p in table["top"])
+    print(f'{table["name"]}: {count} reachable player places, clear approaches, solid tabletop')
+
 properties = lambda **kw: [dict(name=k,type="bool" if type(v) is bool else "string",value=v) for k,v in kw.items()]
 def layer(i, name, data):
     return dict(id=i,name=name,type="tilelayer",width=W,height=H,opacity=1,visible=True,x=0,y=0,data=data)

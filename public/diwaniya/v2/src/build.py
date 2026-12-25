@@ -6,7 +6,7 @@ import json
 
 root = Path(__file__).resolve().parents[1]
 layout = json.loads((root / "src/layout.json").read_text())
-W, H, S = 96, 64, 32
+W, H, S = 48, 32, 32
 image_w, image_h = layout["coordinate_space"]
 U, V = image_w / W, image_h / H
 
@@ -56,32 +56,18 @@ solid=W*H+1
 layers=[layer(1,"Textured diwaniya",list(range(1,solid))),
         layer(2,"Walk boundaries",[0 if p in floor else solid for p in grid]),
         layer(3,"start",[solid+1 if p==spawn else 0 for p in grid])]
-objects=[]
-used=set()
-for i,(name,mode,rect) in enumerate(layout["actions"],1):
-    nearby={p for p in floor if inside(center(p),rect)}
-    assert len(nearby)>=4 and not nearby & used,(name,nearby & used)
-    used |= nearby
-    web="watch.html" if not mode else f"table.html?mode={mode}&table={i}"
-    x1,y1,x2,y2=rect
-    objects.append(dict(id=i,name=name,type="area",x=x1*S/U,y=y1*S/V,
-                        width=(x2-x1)*S/U,height=(y2-y1)*S/V,visible=True,rotation=0,
-                        properties=properties(openWebsite=web,openWebsiteTrigger="onaction",
-                          openWebsiteTriggerMessage="Watch TV · التلفزيون" if not mode else f"Play Kout Bo {mode} · الكوت",
-                          openWebsiteAllowApi=False,openWebsiteClosable=True)))
-    objects[-1]["class"]="area"  # Current Universe; type retained for older Tiled loaders.
-    print(f"{name}: {len(nearby)} reachable action tiles")
+# No baked interactions: new rooms add them in the Universe Map Editor.
 layers.append(dict(id=4,name="floorLayer",type="objectgroup",draworder="topdown",x=0,y=0,
-                   opacity=1,visible=True,objects=objects))
+                   opacity=1,visible=True,objects=[]))
 m=dict(type="map",width=W,height=H,tilewidth=S,tileheight=S,orientation="orthogonal",
        renderorder="right-down",version="1.10",tiledversion="1.11.2",infinite=False,
-       compressionlevel=-1,nextlayerid=5,nextobjectid=len(objects)+1,layers=layers,
+       compressionlevel=-1,nextlayerid=5,nextobjectid=1,layers=layers,
        properties=properties(mapName="Diwaniyat Al-Kout | ديوانية الكوت"),
-       tilesets=[tileset(1,"Original Kuwait blue-hour diwaniya","diwaniya-open.jpg",W*S,H*S),
+       tilesets=[tileset(1,"Original Kuwait blue-hour diwaniya","diwaniya-woka-scale.jpg",W*S,H*S),
                  dict(tileset(solid,"Wall and furniture masks","collision.png",S,S),
                       tiles=[dict(id=0,properties=properties(collides=True))]),
                  tileset(solid+1,"Spawn marker","collision.png",S,S)])
 (root/"diwaniya.tmj").write_text(json.dumps(m,ensure_ascii=False,separators=(",",":"))+"\n")
-runtime=("diwaniya.tmj","diwaniya-open.jpg","collision.png","table.html","watch.html","panel.css")
+runtime=("diwaniya.tmj","diwaniya-woka-scale.jpg","collision.png")
 (root/"runtime.sha256").write_text("".join(f"{hashlib.sha256((root/f).read_bytes()).hexdigest()}  {f}\n" for f in runtime))
 print(f"{len(floor)} connected walk tiles; both sides of each doorway reachable")

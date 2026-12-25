@@ -9,6 +9,7 @@ import tempfile
 
 from unittest import TestCase
 
+import pages
 from pages import entries, git, plan
 
 
@@ -35,6 +36,8 @@ def package(name, image, data):
 
 
 def test():
+    # The temporary repository is not on GitHub: sizes are read from it, also when this runs in CI.
+    os.environ.pop("GITHUB_REPOSITORY", None)
     git("init", "-q")
     git("config", "user.name", "Pages rehearsal")
     git("config", "user.email", "test@example.invalid")
@@ -73,6 +76,11 @@ def test():
     assert git("show", combined + ":b/art.png") == "new"
 
     checks = TestCase()
+    # A publish that would take the site over the limit is refused before anything is pushed.
+    limit, pages.LIMIT = pages.LIMIT, sum(pages.sizes(winner).values()) + 1
+    with checks.assertRaisesRegex(ValueError, "over the Pages limit"):
+        plan(winner)
+    pages.LIMIT = limit
     # Keep a published overlay even when a new revision tries to replace it.
     overlay = Path("public/room.wam")
     overlay.write_text("original")

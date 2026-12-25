@@ -21,6 +21,32 @@ def entries(tree):
     }
 
 
+# The push to gh-pages comes before Pages builds it, so a site that is too big to build would leave the branch
+# unable to publish anything. GitHub says "1 GB"; the site already publishes above 10**9 bytes.
+LIMIT = 1024**3
+
+
+def sizes(commit):
+    """Bytes of every published file. CI has none of the old blobs (blob:none), so there GitHub is asked."""
+    repo = os.getenv("GITHUB_REPOSITORY")
+    if repo:
+        listing = json.loads(subprocess.check_output(["gh", "api", f"repos/{repo}/git/trees/{commit}?recursive=1"]))
+        if listing.get("truncated"):
+            raise ValueError("Cannot measure the published site")
+        return {Path(i["path"]): i["size"] for i in listing["tree"] if i["type"] == "blob"}
+    rows = (row.split("\t", 1) for row in git("ls-tree", "-rzl", commit).split("\0") if row)
+    return {Path(path): int(meta.split()[3]) for meta, path in rows}
+
+
+def check_size(pages, inputs):
+    total = sizes(pages)
+    total.update((dest, src.stat().st_size) for dest, src in inputs.items())
+    size = sum(total.values())
+    if size > LIMIT:
+        raise ValueError(f"The site would be {size} bytes, over the Pages limit of {LIMIT}. Nothing was published.")
+    print(f"Site size {size} of {LIMIT} bytes")
+
+
 def runtime(public):
     """A package with runtime.sha256 ships only its verified release files."""
     files = set(public)
@@ -136,6 +162,7 @@ def plan(pages):
             blob = git("hash-object", "-w", "--no-filters", "--", str(src))
             git("update-index", "--add", "--cacheinfo", "100644", blob, str(dest), env=env)
         tree = git("write-tree", "--missing-ok", env=env)
+    check_size(pages, inputs)
     new = entries(tree)
     if old.keys() - new.keys():
         raise ValueError("Pages deletion refused")
